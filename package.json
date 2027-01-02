@@ -1,0 +1,18 @@
+{
+  "name": "ultimo_changuito",
+  "private": true,
+  "description": "Completá la lista de compras y pasá por caja antes de que cierre el súper.",
+  "scripts": {
+    "test": "node tests/shop.mjs && node tests/offline.mjs",
+    "build": "node tools/build.cjs",
+    "check": "node tools/build.cjs --check && node tests/offline.mjs",
+    "art": "node art/encode.cjs productos super people && node art/logo.cjs"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.0",
+    "sharp": "0.35.6"
+  }
+}
